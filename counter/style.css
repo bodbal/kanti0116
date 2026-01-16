@@ -12,7 +12,6 @@ body {
     flex-direction: column;
 }
 
-/* HEADER */
 header {
     height: 70px;
     width: 100%;
@@ -28,7 +27,6 @@ header h1 {
     color: #333;
 }
 
-/* MAIN */
 main {
     flex: 1;
     display: flex;
